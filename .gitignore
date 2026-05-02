@@ -1,0 +1,6 @@
+**.ipynb_checkpoints/
+.virtual_documents/
+data/clan_matches_test.csv
+data/clan_matches_training.csv
+data/member_stats_test.csv
+data/member_stats_training.csv
